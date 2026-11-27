@@ -1,4 +1,4 @@
-# titleman-ai
+# Titleman
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,94 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-titleman-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://titleman.ai/
+Titleman provides an autonomous operating system for commercial real estate, enabling automated deal discovery, acquisitions, asset and property management, legal, finance, and HR functions. The platform leverages AI to streamline workflows, improve efficiency, and empower real estate professionals with data-driven insights across the property lifecycle.
+
+**Areas:** Real Estate · AI · Automation · Property Management · FinTech
+
+## Titleman on APIs.io
+
+Everything profiled for Titleman is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/titleman-ai/](https://apis.io/providers/titleman-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Titleman API](https://apis.io/apis/titleman-ai/titleman-api/) — Titleman provides an AI operating system for real estate developers; the developer portal lists documentation but no machine-readable API spec was found.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Titleman Domain Security](https://apis.io/security/titleman-ai/titleman-ai-domain-security/)
+- [Titleman Vulnerability Disclosure](https://apis.io/security/titleman-ai/titleman-ai-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://titleman.ai/)
+- [Documentation](https://titleman.ai/resources/guides)
+- [Pricing](https://titleman.ai/pricing)
+- [Support](https://titleman.ai/support)
+- [Blog](https://titleman.ai/resources/blog)
+- [Security](https://titleman.ai/security)
+- [Terms of service](https://titleman.ai/terms)
+- [Privacy policy](https://titleman.ai/legal/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 25.7** — emerging · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 36.2 |
+
+**Agent readiness 25.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/titleman-ai/](https://apis.io/providers/titleman-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Titleman: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/titleman-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
